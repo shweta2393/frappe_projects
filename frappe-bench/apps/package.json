@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "frappe-ui": "^0.1.166",
+    "tailwindcss": "^3.0.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.1.6"
+  }
+}
